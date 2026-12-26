@@ -23,8 +23,7 @@ jobs:
       - name: Extract project
         run: |
           mkdir buildsrc
-          unzip MoqiAutoClick_Android_BuildReady.zip -d buildsrc
-
+           unzip MoqiAutoClick_Android_Fixed.zip -d buildsrc
       - name: Build APK
         run: gradle -p buildsrc/MoqiAutoClick_Android assembleDebug
 
